@@ -74,17 +74,19 @@ export default function SubPage({ params }) {
             </div>
           </div>
 
-          <div className="subpage-visual">
-            <img
-              src={pageImage}
-              alt={`${page.eyebrow} da Nivrix`}
-              title={page.title}
-              fetchPriority="high"
-              loading="eager"
-              decoding="async"
-            />
-            <span>{page.eyebrow}</span>
-          </div>
+          {!legalDocument && (
+            <div className="subpage-visual">
+              <img
+                src={pageImage}
+                alt={`${page.eyebrow} da Nivrix`}
+                title={page.title}
+                fetchPriority="high"
+                loading="eager"
+                decoding="async"
+              />
+              <span>{page.eyebrow}</span>
+            </div>
+          )}
         </section>
 
         {legalDocument ? (

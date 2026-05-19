@@ -1123,6 +1123,11 @@ h3 {
 
 .theme-legal .subpage-hero {
   color: var(--ink);
+  grid-template-columns: minmax(0, 900px);
+  justify-content: center;
+  justify-items: center;
+  min-height: 520px;
+  text-align: center;
 }
 
 .theme-legal .section-kicker.light {
@@ -1131,6 +1136,12 @@ h3 {
 
 .theme-legal .subpage-hero p {
   color: var(--muted);
+  margin-left: auto;
+  margin-right: auto;
+}
+
+.theme-legal .subpage-hero .hero-actions {
+  justify-content: center;
 }
 
 .theme-legal .button-secondary {
@@ -1339,6 +1350,7 @@ h3 {
   max-width: 980px;
   margin: 0 auto;
   padding: 54px;
+  text-align: center;
   background: var(--panel);
   border: 1px solid var(--line);
   border-radius: 8px;
@@ -1372,6 +1384,9 @@ h3 {
 
 .legal-topic p {
   margin-bottom: 16px;
+  margin-left: auto;
+  margin-right: auto;
+  max-width: 780px;
   color: var(--muted);
   font-size: 17px;
 }
